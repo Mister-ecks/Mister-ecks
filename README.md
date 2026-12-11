@@ -14,7 +14,7 @@
 <br>
 
 > Four years building production web applications. Most of my time goes to a
-> multi-tenant property SaaS — dashboards over 1,000+ units, tenant records,
+> multi-tenant property SaaS - dashboards over 1,000+ units, tenant records,
 > invoices and maintenance requests, each client working inside its own account.
 > Alongside that I design and ship client sites end to end, and I take on QA
 > when a product needs someone to find what's broken before users do.
