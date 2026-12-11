@@ -8,7 +8,6 @@
 <a href="mailto:omosakuemmanuel22@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Mister-ecks&style=for-the-badge&color=2C5364"/>
 
 </div>
 
@@ -77,12 +76,20 @@ Book campaign and audit landing pages with form integrations.
 
 <br>
 
-<div align="center">
+## Experience
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mister-ecks&show_icons=true&hide_border=true&theme=tokyonight&hide_title=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mister-ecks&layout=compact&hide_border=true&theme=tokyonight&langs_count=6&hide=html,css"/>
+| | | |
+| :--- | :--- | :--- |
+| **FlavorQueste** | QA Engineer · *Contract* | May 2026 – Present |
+| **Waitlist Ltd** | Software Engineer | Mar 2025 – Present |
+| **African Institute of Technology and Innovation** | Principal Frontend Tutor & Course Coordinator | Mar 2023 – Jul 2025 |
+| **Menaget Inc.** | Software Engineer · *Delaware, US* | Mar 2024 – Feb 2025 |
+| **Kulipal** | Software Engineer · *California, US* | Feb 2023 – Jan 2024 |
+| **Diagon** | Software Engineer | May 2021 – Dec 2022 |
 
-</div>
+<sub>BSc Systems Engineering, University of Lagos · Second Class Upper</sub>
+
+<br>
 
 <div align="center">
 
